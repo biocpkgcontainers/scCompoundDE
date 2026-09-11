@@ -4,6 +4,7 @@
 [![Bioc-check](https://github.com/SubhadipJana1409/scCompoundDE/actions/workflows/bioc-check.yml/badge.svg)](https://github.com/SubhadipJana1409/scCompoundDE/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Bioconductor devel](https://img.shields.io/badge/Bioconductor-devel-blue)](https://bioconductor.org/packages/devel/bioc/html/scCompoundDE.html)
+[![GitHub Sponsors](https://img.shields.io/badge/sponsor-GitHub-pink.svg)](https://github.com/sponsors/SubhadipJana1409)
 
 ## Overview
 
@@ -165,6 +166,12 @@ tcRatio(result)              # named numeric: TC_ratio per gene
 > Decomposition of Pseudo-Bulk Differential Expression for
 > Single-Cell RNA-seq. R package version 0.99.0.
 > https://github.com/SubhadipJana1409/scCompoundDE
+
+## Supporting this work
+
+If `scCompoundDE` helps your research, please consider
+[sponsoring @SubhadipJana1409](https://github.com/sponsors/SubhadipJana1409)
+to support maintenance and new features.
 
 ## License
 
