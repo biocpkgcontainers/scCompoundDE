@@ -8,3 +8,6 @@
 .positai
 .RDataTmp*
 *.BiocCheck/
+
+# pkgdown site output
+docs/

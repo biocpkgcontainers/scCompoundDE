@@ -1,3 +1,9 @@
+# scCompoundDE 1.1.1
+
+## Maintenance
+
+* Version aligned with the Bioconductor 3.25 devel line (release 3.24 carries 1.0.0).
+
 # scCompoundDE 0.99.1
 
 ## Bug fixes
